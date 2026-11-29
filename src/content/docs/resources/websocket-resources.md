@@ -285,6 +285,8 @@ For a comprehensive comparison of the best WebSocket libraries for Node.js, see
   Practical implementation
 - [How to scale WebSockets to millions of connections](https://www.youtube.com/watch?v=vXJsJ52vwAA) -
   Scaling strategies
+- [How to Use WebSockets With Flask and JavaScript](https://www.hassandev.me/blog/youtube/the-only-websockets-tutorial-you-need-NFe9MfyZgCY) -
+  Tutorial with video on the handshake and when to use WebSockets
 
 ## Related Protocols & Technologies
 
