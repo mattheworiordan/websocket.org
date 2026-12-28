@@ -259,6 +259,9 @@ For a comprehensive comparison of the best WebSocket libraries for Node.js, see
   Step-by-step tutorial
 - [WebSocket Security - Cross-Site Hijacking](https://www.christian-schneider.net/CrossSiteWebSocketHijacking.html) -
   Security best practices
+- [WebSocket Security Testing Guide](https://vokecyber.com/resources/websocket-security-testing-guide/) -
+  How to test for cross-site hijacking, injection and authorization bypass, with
+  working code
 - [Exponential Backoff in JavaScript][exponential-backoff] -
   Reconnection strategies
 - [Patterns for Building Realtime Features][ably-realtime-patterns] -
